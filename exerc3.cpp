@@ -1,3 +1,7 @@
+//3. Conversão de dólares para reais com função inline
+//Solicite uma quantia em dólares e a cotação do dólar em reais. Implemente uma função
+//inline para realizar a conversão e retornar o valor em reais.
+
 #include <iostream>
 using namespace std;
 

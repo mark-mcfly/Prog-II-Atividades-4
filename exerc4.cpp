@@ -1,3 +1,8 @@
+//4. Estrutura de aluno e cálculo de média
+//Crie uma estrutura Aluno contendo nome, matrícula e três notas. Implemente uma função
+//que receba um objeto dessa estrutura e retorne a média das três notas. Exiba todos os
+//dados e a média
+
 #include <iostream>
 using namespace std;
 

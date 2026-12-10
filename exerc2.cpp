@@ -1,3 +1,8 @@
+//2. Estrutura e função para soma
+//Solicite dois valores inteiros. Implemente uma função chamada soma que receba os dois
+//valores como parâmetros e retorne o resultado. O programa principal deve chamar a
+//função e exibir a soma.
+
 #include <iostream>
 using namespace std;
 
